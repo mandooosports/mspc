@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 15,
+  "versionCode": 14,
   "versionName": "2.0",
-  "minimumSupportedVersionCode": 15,
+  "minimumSupportedVersionCode": 14,
   "apkUrl": "https://raw.githubusercontent.com/FLASHTVPC/FLASHTV/refs/heads/main/FLASH%20TV.apk?v=16",
   "showExternalDownload": true,
   "externalDownloadUrl": "https://raw.githubusercontent.com/FLASHTVPC/FLASHTV/refs/heads/main/FLASH%20TV.apk?v=16",
