@@ -1,12 +1,12 @@
 {
   "enabled": true,
-  "versionCode": 16,
-  "versionName": "2.2",
-  "minimumSupportedVersionCode": 16,
+  "code": 16,
+  "name": "2.2",
+  "minimumCode": 15,
   "apkUrl": "https://raw.githubusercontent.com/FLASHTVPC/FLASHTV/refs/heads/main/FLASH%20TV.apk",
-  "showExternalDownload": true,
-  "externalDownloadUrl": "https://raw.githubusercontent.com/FLASHTVPC/FLASHTV/refs/heads/main/FLASH%20TV.apk",
-  "externalDownloadLabel": "حمله من رابط مباشر",
+  "externalUrl": "https://raw.githubusercontent.com/FLASHTVPC/FLASHTV/refs/heads/main/FLASH%20TV.apk",
+  "externalLabel": "حمله من رابط مباشر",
+  "showExternal": true,
   "title": "تحديث جديد للتطبيق",
-  "message": " اضافات ومميزات جديدة جربها الان "
+  "message": "إضافات ومميزات جديدة، جرّبها الآن"
 }
