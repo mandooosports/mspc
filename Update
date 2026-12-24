@@ -5,7 +5,7 @@
   "minimumSupportedVersionCode": 18,
   "apkUrl": "https://raw.githubusercontent.com/FLASHTVPC/FLASHTV/refs/heads/main/FLASH%20TV.apk",
   "showExternalDownload": true,
-  "externalDownloadUrl": "https://www.mediafire.com/file/rphxgb5gtymz3de/FLASH_TV.apk/file",
+  "externalDownloadUrl": "https://raw.githubusercontent.com/FLASHTVPC/FLASHTV/refs/heads/main/FLASH%20TV.apk",
   "externalDownloadLabel": "حمله من رابط مباشر",
   "title": "تحديث جديد للتطبيق",
   "message": " تحديث شامل وحل جميع المشاكل "
